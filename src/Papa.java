@@ -3,7 +3,7 @@ public class Papa implements PrivychkiPapa, PrivychkaSpat {
         System.out.println("Хлюп-хлюп");
     }
     public void chesat(){
-        System.out.println("Чес-чес");
+        System.out.println("Чес-hhчес");
     }
 
 
