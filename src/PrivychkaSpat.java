@@ -1,3 +1,3 @@
 public interface PrivychkaSpat {
-    String kakSpit();
+    void String kakSpat();
 }
