@@ -7,10 +7,10 @@ petya.kovyrat();
             Object randomObject = toSee();
             if (randomObject.getClass().equals(Mama.class)){
                 Mama mama = (Mama) randomObject;
-            System.out.println(mama.kakSpat());}
+            System.out.println(mama.khlopat());}
             if (randomObject.getClass().equals(Papa.class)){
                 Papa papa = (Papa) randomObject;
-                System.out.println(papa.);
+                System.out.println(papa.chesat(););
             }
         }
     }

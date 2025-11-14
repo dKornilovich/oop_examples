@@ -1,4 +1,4 @@
-public class Mama implements PrivychkiMama  {
+public class Mama implements PrivychkiMama, PrivychkaSpat {
 
     @Override
     public void podzimat() {
@@ -9,4 +9,5 @@ public class Mama implements PrivychkiMama  {
     public void khlopat(){
         System.out.println("Хлоп-хлоп");
     }
+
 }
